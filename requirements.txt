@@ -1,0 +1,5 @@
+tensorflow>=2.15,<3.0
+numpy>=1.23,<2.0
+opencv-python>=4.8
+matplotlib>=3.7
+scikit-learn>=1.3

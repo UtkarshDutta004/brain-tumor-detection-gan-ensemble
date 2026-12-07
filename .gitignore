@@ -1,0 +1,19 @@
+# Keep the dataset placeholder while ignoring downloaded MRI images.
+data/raw/*
+!data/raw/.gitkeep
+data/synthetic/*
+!data/synthetic/.gitkeep
+
+# Model outputs and Python-generated files.
+models/*.h5
+models/*.keras
+__pycache__/
+*.py[cod]
+
+# Local environments and editor/OS files.
+.venv/
+venv/
+.env
+.vscode/
+.DS_Store
+Thumbs.db
